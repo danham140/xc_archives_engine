@@ -1,0 +1,33 @@
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+
+# Python environments and bytecode
+.venv/
+__pycache__/
+*.py[cod]
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Testing, coverage and linting
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+
+# JavaScript and TypeScript
+node_modules/
+.next/
+
+# Private research and execution artifacts
+private/
+data/
+runs/
+*.log
+*.sqlite*

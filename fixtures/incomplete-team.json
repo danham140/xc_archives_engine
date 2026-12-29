@@ -1,0 +1,33 @@
+{
+  "synthetic": true,
+  "season": 2000,
+  "meet": "Sample League Round 1",
+  "race": "Girls varsity",
+  "sources": [
+    {
+      "id": "paper-a",
+      "published": "2000-10-09",
+      "locator": "p. 2 line 4",
+      "text": "Sample League Round 1, girls varsity — School X inc."
+    },
+    {
+      "id": "paper-b",
+      "published": "2000-10-10",
+      "locator": "p. 6 line 1",
+      "text": "Sample League Round 1, girls varsity — School X incomplete."
+    }
+  ],
+  "expected_after_review": {
+    "team_listings": 1,
+    "source_ids": [
+      "paper-a",
+      "paper-b"
+    ],
+    "team_status": "incomplete",
+    "team_score": null,
+    "team_place": null,
+    "race_date": null,
+    "individual_results": 0,
+    "participation_count": null
+  }
+}

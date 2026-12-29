@@ -1,0 +1,13 @@
+{
+  "synthetic": true,
+  "race": "Demo course / 5 km / varsity / meet 01",
+  "sources": [
+    {"id":"sheet","rows":["A,18:42","B,18:40"]},
+    {"id":"correction","rows":["A,18:32"]}
+  ],
+  "steps": [
+    {"import":"sheet","approve":["sheet:1","sheet:2"],"ranking":["B","A"]},
+    {"import":"correction","disputed":["A"],"ranking":["B","A"]},
+    {"supersede":"sheet:1","approve":["correction:1"],"ranking":["A","B"]}
+  ]
+}
